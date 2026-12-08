@@ -11,9 +11,9 @@ import pathlib
 # The entry itself: one plain string, so the output line is exactly
 # what was written — no joining, no surprises.
 ENTRY_LINE = (
-    "Drop a jammy six-minute egg into the broth, melt in a knob of butter, "
-    "and scatter spring onions — the fifty-cent packet just put on a white "
-    "tablecloth and asked for a reservation."
+    "Drop a jammy six-minute egg into the broth, swirl in a knob of butter, "
+    "and shower spring onions — the fifty-cent packet just put on a white "
+    "tablecloth and booked a table."
 )
 
 
